@@ -7,7 +7,7 @@ This project presents an interactive Global Road Accident Analysis Dashboard tha
 
 The goal of this project is to demonstrate how data analytics and visualization can be used to support policy making, road safety planning, and public awareness.
 
- Key Questions Answered
+## Key Questions Answered
 
 How have global road accidents trended over time?
 
@@ -21,7 +21,7 @@ How do weather conditions and days of the week influence accident rates?
 
 Is there a difference between urban and rural accident occurrences?
 
- Dashboard Highlights
+ ## Dashboard Highlights
  Summary Metrics
 
 Total Road Accidents: 132,003
@@ -36,7 +36,7 @@ Peak Accident Day: Tuesday
 
 Most Hazardous Weather Condition: Windy
 
- Trend Analysis
+## Trend Analysis
 
 A line chart shows the global trend of road accidents from 2000 to 2024.
 
@@ -58,7 +58,8 @@ India
 
 This comparison highlights how road safety challenges vary across regions.
 
- Demographic Insights
+''' 
+ ## Demographic Insights
 
 Most Affected Age Group: Under 18 years
 
@@ -84,7 +85,7 @@ Urban Accidents: 65,499
 
 Accident occurrence is almost evenly split, suggesting that road safety interventions are needed in both settings.
 
- Time‑Based Insights
+## Time‑Based Insights
 
 Highest Accident Day: Tuesday
 
@@ -118,13 +119,13 @@ Weather Conditions
 
 Human behavior remains the dominant contributor to road accidents.
 
- Tools & Technologies
+ ## Tools & Technologies
 
 Tableau – Dashboard design and visualization
 
 Data Cleaning & Modeling – Pre‑processed dataset (aggregated accident records)
 
- Repository Structure
+## Repository Structure
 ├── assets/
 │   └── dashboard_screenshot.png
 ├── data/
@@ -133,7 +134,7 @@ Data Cleaning & Modeling – Pre‑processed dataset (aggregated accident record
 │   └── global_road_accident_dashboard.twbx
 └── README.md
 
- Key Takeaways
+ ## Key Takeaways
 
 Road accidents remain a global public safety challenge.
 
@@ -143,7 +144,7 @@ Human factors such as drunk and distracted driving outweigh environmental causes
 
 Data‑driven insights can help governments and organizations design targeted safety interventions.
 
-Connect With Me
+## Connect With Me
 
 If you found this project insightful or would like to collaborate:
 
