@@ -125,15 +125,6 @@ Tableau – Dashboard design and visualization
 
 Data Cleaning & Modeling – Pre‑processed dataset (aggregated accident records)
 
-## Repository Structure
-├── assets/
-│   └── dashboard_screenshot.png
-├── data/
-│   └── road_accident_data.csv
-├── tableau/
-│   └── global_road_accident_dashboard.twbx
-└── README.md
-
  ## Key Takeaways
 
 Road accidents remain a global public safety challenge.
